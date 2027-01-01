@@ -5,7 +5,6 @@
 **What it did**
 
 - Wrote most of the code in `notebook.ipynb` and `inference.py`, including the CNN, the training and the recording rule
-- Suggested the datasets, the animals and the experiments
 - Noticed that the first final model missed 88% of unfamiliar animals, and designed experiment E to fix it
 - Drafted the README and this file
 
@@ -14,6 +13,8 @@
 - Chose the setting for needless recordings (5%)
 - Ran the training in Google Colab, both times, and reported the errors
 - Read the results and checked the files
+- Made edits to the code in `notebook.ipynb` and `inference.py`
+- Suggested the datasets, the animals and the experiments
 
 **How it was checked**
 
