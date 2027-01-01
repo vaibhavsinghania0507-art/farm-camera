@@ -1,0 +1,5 @@
+torch
+timm
+safetensors
+numpy
+pillow

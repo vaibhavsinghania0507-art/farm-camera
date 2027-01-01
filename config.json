@@ -1,0 +1,16 @@
+{
+  "architecture": "mobilenetv2_050",
+  "classes": [
+    "Butterfly",
+    "Cat",
+    "Chicken",
+    "Cow",
+    "Dog",
+    "Horse",
+    "Sheep",
+    "Squirrel"
+  ],
+  "outputs": 9,
+  "image_size": 128,
+  "threshold": 0.401369571685791
+}
